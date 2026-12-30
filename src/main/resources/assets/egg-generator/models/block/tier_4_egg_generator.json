@@ -1,0 +1,6 @@
+{
+  "parent": "egg-generator:block/egg_generator",
+  "textures": {
+    "tier": "minecraft:block/netherite_block"
+  }
+}

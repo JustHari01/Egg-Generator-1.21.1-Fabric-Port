@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "egg-generator",
+  "name": "Egg Generator (UNOFFICIAL)",
+  "version": "${version}",
+  "authors": [
+    "OffsetMonkey538",
+    "JustHari01"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "top.offsetmonkey538.egggenerator.EggGenerator"
+    ],
+    "client": [
+      "top.offsetmonkey538.egggenerator.EggGeneratorClient"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*"
+  },
+  "contact": {
+    "sources": "https://github.com/JustHari01/Egg-Generator-1.21.1-Fabric-Port"
+  },
+  "icon": "icon.png"
+}
